@@ -1,0 +1,137 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+:root {
+    --clr-amarillo: #DCC48E;
+    --clr-header: #6D647D;
+    --clr-moraditofondo: #27233A;
+}
+
+body {
+    background-color: var(--clr-moraditofondo);
+    color: var(--clr-header);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: var(--clr-header);
+    color: var(--clr-moraditofondo);
+    border-bottom-left-radius: 3rem;
+    border-bottom-right-radius: 3rem;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+.instrucciones {
+    margin-bottom: 2rem;
+    font-size: 18px;
+}
+
+.marcador {
+    background-color: var(--clr-amarillo);
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--clr-moraditofondo);
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.marcador .nombre {
+    position: absolute;
+    color: var(--clr-header);
+    background-color: var(--clr-moraditofondo);
+    line-height: 1;
+    padding: .5rem;
+    border-radius: .5rem;
+    border: 2px solid var(--clr-amarillo);
+
+}
+
+.marcador .nombre-jugador {
+    right: 85%;
+}
+
+.marcador .nombre-computadora {
+    left: 85%;
+}
+
+.marcador .puntos {
+    font-size: 1.6rem;
+}
+
+.elegi-tu-arma {
+    margin-bottom: 2rem;
+}
+
+.elegi-tu-arma h2 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: .5rem;
+}
+
+.armas {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.arma {
+    font-size: 2rem;
+    background-color: var(--clr-header);
+    border: 0;
+    padding: .5rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.mensaje {
+    margin-bottom: 2rem;
+    line-height: 1.8;
+}
+
+.mensaje .eleccion {
+    color: var(--clr-moraditofondo);
+    background-color: var(--clr-amarillo);
+    border-radius: .25rem;
+    padding-inline: .25rem;
+}
+
+.btn {
+display: inline-flex;
+  padding: 1rem 1rem;
+  border-radius: .5rem;
+  background: var(--clr-header);
+  color: var(--clr-moraditofondo);
+  cursor: pointer;
+  justify-content: center;
+  font-weight: bold;
+  transition: color ease-out 0.3s;
+}
+
+.btn:hover {
+      background: var(--clr-moraditofondo);
+  color: var(--clr-header);
+  border: 0.0625rem solid var(--clr-header);
+}
+
+.disabled {
+    display: none;
+}
